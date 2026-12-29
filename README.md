@@ -426,59 +426,10 @@ Agno uses tool function descriptions and schemas to make tools available to the 
 | PowerShell activation blocked | Use Command Prompt activation or adjust the execution policy for the current user. |
 | Invalid timezone | Use an IANA timezone such as `Asia/Kolkata` or `Europe/London`. |
 
-## 📚 Learning Outcomes
-
-By completing this project, the following concepts are demonstrated:
-
-1. Creating an AI agent using the Agno framework.
-2. Connecting a Google Gemini model to an agent.
-3. Registering custom Python functions as tools.
-4. Integrating a prebuilt tool toolkit.
-5. Understanding model-driven tool selection and function calling.
-6. Handling tool outputs and errors.
-7. Persisting structured data using SQLite.
-8. Maintaining conversation context across runs.
-9. Separating configuration, agent logic, tools and tests.
-10. Testing tool functions independently of the language model.
-
-## 📸 Suggested Submission Evidence
-
-Before submitting the project, capture screenshots showing:
-
-1. The project structure in VS Code.
-2. The assistant starting successfully in the terminal.
-3. A successful calculator request.
-4. A successful web-search request.
-5. A date/time request.
-6. Saving a note and retrieving it in a later request.
-7. A follow-up question demonstrating conversation history.
-8. The automated test suite passing.
-
-Do not include your `.env` file or expose your API key in screenshots.
-
-## 🚀 Future Improvements
-
-Possible extensions beyond the Week 03 scope:
-
-- Add a Streamlit or web-based chat interface.
-- Add note update and deletion operations with confirmation.
-- Add export of notes to Markdown or CSV.
-- Add user authentication and per-user data separation.
-- Add structured tool-call logging and performance metrics.
-- Add more tools such as task management, reminders and file search.
 
 ## 📖 References
 
 - [Instructor's December 2026 Internship Repository](https://github.com/list-tuple/Dec2026_Internship)
-- [Agno Documentation](https://docs.agno.com/)
-- [Agno Agent Documentation](https://docs.agno.com/agents)
-- [Agno Toolkits](https://docs.agno.com/tools)
-- [Agno SQLite Database](https://docs.agno.com/database/providers/sqlite/usage/sqlite-for-agent)
-- [Google AI Studio](https://aistudio.google.com/apikey)
-- [Google Gemini API Documentation](https://ai.google.dev/gemini-api/docs)
-- [Python Documentation](https://docs.python.org/3/)
-- [SQLite Documentation](https://www.sqlite.org/docs.html)
-- [pytest Documentation](https://docs.pytest.org/)
 
 ---
 
