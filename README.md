@@ -154,11 +154,10 @@ Create a free API key through [Google AI Studio](https://aistudio.google.com/api
 ### 2. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd smart-productivity-assistant
+git clone https://github.com/pandrankijnanasricharan-sys/single-agent-creation-with-tools.git
+cd single-agent-creation-with-tools
 ```
 
-If you downloaded the project ZIP, extract it and open the extracted project folder in your terminal or VS Code.
 
 ### 3. Create a virtual environment
 
